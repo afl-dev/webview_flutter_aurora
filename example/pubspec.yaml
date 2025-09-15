@@ -1,0 +1,24 @@
+name: webview_flutter_aurora_example
+description: Demonstrates how to use the webview_flutter_aurora plugin.
+organization: ru.auroraos
+publish_to: none
+environment:
+  sdk: ^3.6.0
+  flutter: '>=3.27.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter_aurora:
+    sdk: flutter
+  webview_flutter_platform_interface: ^2.10.0
+  path_provider: ^2.0.9
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/demo_page.html

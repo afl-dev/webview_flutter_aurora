@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=webview_flutter_aurora_example
+Comment=Demonstrates how to use the webview_flutter_aurora plugin.
+Icon=ru.auroraos.webview_flutter_aurora_example
+Exec=/usr/bin/ru.auroraos.webview_flutter_aurora_example
+X-Nemo-Application-Type=silica-qt5
+
+[X-Application]
+OrganizationName=ru.auroraos
+ApplicationName=webview_flutter_aurora_example
+Permissions=Internet;UserDirs;DeviceInfo;Audio;ru.cryptopro.gui@ru.cryptopro.csp;ru.cryptopro.nmcades@ru.cryptopro.csp;

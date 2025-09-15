@@ -1,0 +1,26 @@
+name: webview_flutter_aurora
+description: The Aurora OS implementation for the webview_flutter.
+version: 0.1.1
+homepage: null
+environment:
+  sdk: ^3.6.0
+  flutter: '>=3.27.0'
+flutter:
+  plugin:
+    implements: webview_flutter
+    platforms:
+      aurora:
+        pluginClass: WebviewFlutterAuroraPlugin
+        dartPluginClass: AuroraWebViewPlatform
+dependencies:
+  flutter:
+    sdk: flutter
+  path: ^1.8.3
+  webview_flutter_platform_interface: ^2.10.0
+  aurora_libaurorawebview:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.7
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
